@@ -1,0 +1,1 @@
+window._CCSettings={platform:"web-mobile",groupList:["default"],collisionMatrix:[[true]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:"db://assets/MainScene.fire",orientation:"",jsList:[],bundleVers:{internal:"d17e2",resources:"9fd3e",main:"780b9"}};
